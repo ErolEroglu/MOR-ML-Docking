@@ -1,0 +1,12 @@
+# Core Python packages used by the ligand-based workflow
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+rdkit
+mordredcommunity
+shap
+joblib
+networkx
+requests

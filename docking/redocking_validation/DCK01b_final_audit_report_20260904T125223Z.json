@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-09-04T12:52:38.857349+00:00",
+  "version": "DCK01b_v1_NETWORKX_GRAPH_ISOMORPHISM_AUDIT",
+  "source_DCK01_run": "20260904T113410Z",
+  "n_poses_audited": 297,
+  "full_graph_isomorphism_all_poses": true,
+  "no_mapping_truncation": true,
+  "max_RMSD_disagreement_A": 3.552713678800501e-15,
+  "RMSD_agreement_tolerance_A": 0.05,
+  "independent_RMSD_agreement_pass": true,
+  "sampling_conclusions_unchanged": true,
+  "dck01b_audit_pass": true,
+  "recommended_primary_inactive": "9PXU",
+  "recommended_primary_active": "8EF6",
+  "recommended_secondary_active": "8EFO",
+  "automatic_freeze": false,
+  "docking_rerun": false
+}

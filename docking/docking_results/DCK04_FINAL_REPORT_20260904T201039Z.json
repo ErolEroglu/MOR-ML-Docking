@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-09-05T11:57:20.214282+00:00",
+  "version": "DCK04_v1.1_OFFICIAL_VINA_BINARY_CLI",
+  "run_stamp": "20260904T201039Z",
+  "source_DCK03_run": "20260904T192213Z",
+  "freeze_id": "MOR_FREEZE_DCK01b_20260904T125223Z_9PXU_8EF6_8EFO",
+  "pairs": 7,
+  "ligands": 14,
+  "receptors": 3,
+  "seeds": [
+    13,
+    42,
+    2026
+  ],
+  "expected_jobs": 126,
+  "successful_jobs": 126,
+  "failed_jobs": 0,
+  "total_retained_scored_poses": 2502,
+  "minimum_modes_per_job": 18,
+  "median_modes_per_job": 20.0,
+  "maximum_modes_per_job": 20,
+  "vina": {
+    "version": "1.2.7",
+    "execution_mode": "OFFICIAL_PRECOMPILED_BINARY_CLI",
+    "binary": "/content/dck04_vina_bin/vina_1.2.7_linux_x86_64",
+    "binary_sha256": "f31f774f723bba7bbe6e9d1c47577020eea9a8da16424284c043d22593570644",
+    "exhaustiveness": 32,
+    "requested_num_modes": 20,
+    "energy_range_kcal_mol": 5.0
+  },
+  "primary_inactive": "9PXU",
+  "primary_active": "8EF6",
+  "secondary_active_ensemble": "8EFO",
+  "common_box_size_A": [
+    24.0,
+    27.0,
+    24.0
+  ],
+  "receptor_specific_centers": true,
+  "rank1_biologically_privileged": false,
+  "vina_score_is_efficacy": false,
+  "vina_score_is_experimental_deltaG": false,
+  "all_modes_retained_for_IFP": true,
+  "DCK05_manifest": "/content/drive/MyDrive/MOR_CHEMBL233_ML/14_DOCKING_MD/DCK04_FROZEN_RECEPTOR_PILOT_DOCKING/runs/20260904T201039Z/reports/DCK04_DCK05_READY_POSE_MANIFEST_20260904T201039Z.csv",
+  "DCK05_manifest_sha256": "fd02af2f2db93885c355498367e018cbca91023f32073c6fbed076e4e6b8dc7b",
+  "all_pose_score_table": "/content/drive/MyDrive/MOR_CHEMBL233_ML/14_DOCKING_MD/DCK04_FROZEN_RECEPTOR_PILOT_DOCKING/runs/20260904T201039Z/reports/DCK04_ALL_POSE_SCORES_20260904T201039Z.csv",
+  "all_pose_score_table_sha256": "7abbe19a1377a2e87d00b76756efdc8ff61a6b57867579270c43583efa33ce46",
+  "next_step": "DCK05 \u2014 Meeko PDBQT-to-SDF pose reconstruction and residue-level ProLIF interaction fingerprints / top-N occupancy."
+}

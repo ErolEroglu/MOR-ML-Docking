@@ -1,0 +1,9 @@
+dataset,feature_space,train_rows,train_features,test_rows,test_features
+binding,Morgan2048_r2+Mordred2D,1874,2446,468,2446
+binding,Morgan2048_r2+RDKit2D,1874,2179,468,2179
+binding,MACCS166+Mordred2D,1874,564,468,564
+binding,MACCS166+RDKit2D,1874,297,468,297
+functional,Morgan2048_r2+Mordred2D,1558,2476,389,2476
+functional,Morgan2048_r2+RDKit2D,1558,2179,389,2179
+functional,MACCS166+Mordred2D,1558,594,389,594
+functional,MACCS166+RDKit2D,1558,297,389,297

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite the repository and the associated paper once its DOI is available."
+title: "MOR-ML-Docking: Paper 1 reproducibility package"
+type: software
+version: 1.0.0
+date-released: 2026-09-28
+authors:
+  - name: "MOR CHEMBL233 Project Team"
+keywords:
+  - mu-opioid receptor
+  - CHEMBL233
+  - machine learning
+  - QSAR
+  - molecular docking
+  - SHAP
+  - ProLIF
+  - agonist antagonist classification
+abstract: >-
+  Frozen Paper 1 analysis package containing 21 canonical notebooks, curated
+  ChEMBL_37-derived datasets, split assignments, model evaluation outputs,
+  explainability/robustness tables, and docking/interaction-fingerprint results.

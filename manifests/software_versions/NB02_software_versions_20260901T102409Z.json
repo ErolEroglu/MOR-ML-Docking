@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-09-01T10:27:53.404346+00:00",
+  "notebook": "MOR_NB02_Binding_Ki_CellBased_Curation.ipynb",
+  "python": "3.13.15 (main, Aug  6 2026, 11:06:23) [GCC 11.4.0]",
+  "pandas": "2.2.3",
+  "numpy": "2.1.3",
+  "rdkit": "2026.03.5"
+}

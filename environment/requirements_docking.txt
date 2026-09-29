@@ -1,0 +1,12 @@
+# Python-side docking / interaction-analysis dependencies
+numpy
+pandas
+scipy
+matplotlib
+rdkit
+biopython
+networkx
+meeko==0.8.0
+prolif==2.2.1
+MDAnalysis
+# AutoDock Vina 1.2.7 was used as an external executable for DCK04.

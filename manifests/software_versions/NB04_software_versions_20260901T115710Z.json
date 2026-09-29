@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-09-01T12:04:29.593830+00:00",
+  "notebook": "MOR_NB04_Functional_Activity_Curation_and_Final_Labels.ipynb",
+  "python": "3.13.15 (main, Aug  6 2026, 11:06:23) [GCC 11.4.0]",
+  "pandas": "2.2.3",
+  "numpy": "2.1.3",
+  "rdkit": "2026.03.5"
+}

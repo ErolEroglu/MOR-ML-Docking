@@ -1,0 +1,9 @@
+gate,pass,detail
+canonical_notebook_count,True,21
+all_notebooks_output_cleared,True,0 failures
+no_DCK07plus_notebooks,True,
+no_joblib_binaries,True,
+no_manuscript_docx_in_repo,True,
+curated_data_present,True,
+split_files_present,True,
+docking_results_present,True,

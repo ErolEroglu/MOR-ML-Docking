@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "2026-09-04T18:51:01.223802+00:00",
+  "version": "DCK02_v1.2_STEREO_GATED_3D_RELEASE",
+  "run_stamp": "20260904T180612Z",
+  "freeze_id": "MOR_FREEZE_DCK01b_20260904T125223Z_9PXU_8EF6_8EFO",
+  "master_pairs_preserved": 13,
+  "master_ligands_preserved": 26,
+  "all_26_protonation_identity_pass": true,
+  "source_stereo_defined_ligands": 14,
+  "source_stereo_ambiguous_ligands": 12,
+  "defined_ligands_3D_QC_pass": 14,
+  "DCK03_ready_pairs": 7,
+  "DCK03_ready_ligands": 14,
+  "DCK03_ready_agonists": 7,
+  "DCK03_ready_antagonists": 7,
+  "stereo_provenance_review_pairs": 6,
+  "stereo_provenance_review_ligands": 12,
+  "review_ligands_3D_generated": false,
+  "pdbqt_prepared": false,
+  "docking_performed": false,
+  "next_steps": {
+    "immediate": "DCK03 may process only the 14 DCK03-ready ligands.",
+    "parallel": "DCK02b should resolve stereochemical provenance for the 12 review ligands."
+  }
+}

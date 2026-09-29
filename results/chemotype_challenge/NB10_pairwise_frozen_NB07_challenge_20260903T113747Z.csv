@@ -1,0 +1,3 @@
+challenge,n_pairs,n_unique_agonists,n_unique_antagonists,pairwise_concordance,mean_probability_margin,median_probability_margin,min_probability_margin,max_probability_margin
+ALL_SAME_SCAFFOLD_TEST_PAIRS,1,1,1,0.0,-0.0020000000000000018,-0.0020000000000000018,-0.0020000000000000018,-0.0020000000000000018
+HIGH_SIMILARITY_TEST_PAIRS_TANIMOTO_GE_0.70,1,1,1,0.0,-0.0020000000000000018,-0.0020000000000000018,-0.0020000000000000018,-0.0020000000000000018

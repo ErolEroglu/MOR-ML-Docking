@@ -1,0 +1,6 @@
+pdb_id,state,role,ligand_name,repair_policy,n_repaired_residues,n_added_heavy_atoms,min_repair_distance_native_ligand_A,top1_success_rate,best20_success_rate,median_top1_RMSD_A,median_best20_RMSD_A,median_best_pose_rank,median_top1_contact_recall,median_top1_contact_jaccard,median_bestRMSD_contact_recall,sampling_pass,ranking_pass,redocking_pass
+8EF5,ACTIVE,active_robustness,fentanyl,RAW_NO_REPAIR,0,0,,0.0,1.0,6.705603456811325,1.4293121282631034,4.0,0.6666666666666666,0.5454545454545454,0.7777777777777778,True,False,False
+8EF6,ACTIVE,active_ensemble_candidate,morphine,RAW_NO_REPAIR,0,0,,1.0,1.0,1.8549991400331733,1.8512904379686839,1.0,0.8333333333333334,0.7692307692307693,0.8333333333333334,True,True,True
+8EFO,ACTIVE,active_primary_candidate,PZM21,RAW_NO_REPAIR,0,0,,0.0,1.0,2.1583529461142343,1.8291648914190333,4.0,0.9411764705882353,0.7619047619047619,0.8823529411764706,True,False,False
+9MQJ,INACTIVE,inactive_candidate,#020_E1,EXISTING_RESIDUE_HEAVY_ATOMS_ONLY,54,197,6.724699918955469,0.0,1.0,7.700164969123986,0.904305830171829,2.0,0.8,0.631578947368421,0.8,True,False,False
+9PXU,INACTIVE,inactive_candidate,naloxone,EXISTING_RESIDUE_HEAVY_ATOMS_ONLY,36,128,7.253274570840391,0.0,1.0,5.154426600828976,0.6725938286464801,4.0,0.9166666666666666,0.7857142857142857,0.9166666666666666,True,False,False
