@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this reproducibility package, please cite the repository and the associated paper once its DOI is available."
-title: "MOR-ML-Docking: Paper 1 reproducibility package"
+title: "Integrating Explainable Machine Learning and Scaffold-Resolved Chemical Diversity to Characterize Binding Affinity and Agonist–Antagonist Functional Behavior at the μ-Opioid Receptor"
 type: software
 version: 1.0.0
 date-released: 2026-09-28
@@ -9,13 +9,19 @@ authors:
 keywords:
   - mu-opioid receptor
   - CHEMBL233
-  - machine learning
-  - QSAR
-  - molecular docking
-  - SHAP
-  - ProLIF
+  - ChEMBL_37
+  - explainable machine learning
+  - binding affinity
   - agonist antagonist classification
+  - scaffold-resolved chemical diversity
+  - chemical space
 abstract: >-
-  Frozen Paper 1 analysis package containing 21 canonical notebooks, curated
-  ChEMBL_37-derived datasets, split assignments, model evaluation outputs,
-  explainability/robustness tables, and docking/interaction-fingerprint results.
+  Ligand-centric reproducibility package for human mu-opioid receptor
+  (CHEMBL233) binding-affinity regression and agonist-antagonist functional
+  classification using ChEMBL_37-derived data. Includes assay-aware data
+  curation, molecular descriptor and fingerprint workflows, model evaluation,
+  SHAP interpretation, robustness and applicability-domain analyses, and
+  scaffold-resolved chemical diversity analyses. Receptor docking,
+  protein-ligand interaction fingerprints, and molecular dynamics are outside
+  the scope of the associated manuscript and are retained only as legacy
+  archival materials in this repository.
