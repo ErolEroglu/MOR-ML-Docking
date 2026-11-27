@@ -3,7 +3,7 @@
 ## `data/curated/`
 - `CHEMBL233_binding_Ki_cell_based_FINAL...csv`: molecule-level cell-based Ki regression dataset; target `pKi`.
 - `CHEMBL233_agonist_antagonist_CORE_CLEAN...csv`: primary functional classification dataset; target `binary_label` (agonist=1, antagonist=0).
-- `...FINAL_STRICT...csv` and `...BROAD_SENSITIVITY...csv`: prespecified curation-sensitivity datasets.
+- `...FINAL_STRICT...` and `...BROAD_SENSITIVITY...`: prespecified curation-sensitivity datasets.
 - `CHEMBL233_functional_assay_dictionary_AUTO...csv`: assay-level functional annotation/provenance used in label curation.
 
 ## `data/splits/`
@@ -25,7 +25,7 @@ Contains random/scaffold sensitivity, functional curation sensitivity, 100-permu
 Contains binding leverage AD, functional hybrid Morgan-Tanimoto + Mordred-leverage AD, and AD-stratified performance.
 
 ## `results/chemotype_challenge/`
-Contains stereochemistry-aware scaffold analyses, same-scaffold cross-class matched pairs, mixed-efficacy challenge metrics and the docking-discovery candidate cohort.
+Contains stereochemistry-aware scaffold analyses, same-scaffold cross-class matched pairs and mixed-efficacy challenge metrics. The `NB10_DOCKING_DISCOVERY_CANDIDATE_MASTER...` table is retained for follow-up work and is not part of the current manuscript evidence.
 
-## `docking/`
-Machine-readable Paper 1 structural outputs, organized into receptor/redocking validation, ligand representation QC, docking summaries, and matched-pair IFP/statistics.
+## Legacy archival content
+The `docking/` directory contains receptor/redocking validation, ligand-preparation QC, docking summaries and matched-pair interaction-fingerprint outputs from the earlier integrated package. These files are retained for provenance/follow-up work only and are excluded from the current manuscript. The same exclusion applies to DCK notebooks and docking-specific figures.

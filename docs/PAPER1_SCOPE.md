@@ -1,8 +1,26 @@
-# Paper 1 scope freeze
+# Current manuscript scope
 
-The public Paper 1 release is frozen at **NB00–NB10 + DCK00–DCK06**.
+**Manuscript title:** Integrating Explainable Machine Learning and Scaffold-Resolved Chemical Diversity to Characterize Binding Affinity and Agonist–Antagonist Functional Behavior at the μ-Opioid Receptor
 
-Included correction/audit stages: **DCK01b, DCK01c and DCK05b**.  
-Excluded: **DCK07+**, including MD cohort freeze, system construction, equilibration, production MD and trajectory analysis.
+The current article is a ligand-centric study of human μ-opioid receptor (MOR; CHEMBL233) binding affinity and agonist–antagonist functional behavior using the frozen ChEMBL_37 dataset.
 
-No DCK07+ file should be added to this repository. If the companion MD work is released, it should use a separate repository or a clearly independent release package.
+## Included
+
+- Assay-aware curation of the cell-based Ki binding-affinity dataset and molecule-level pKi endpoint.
+- Curation of the agonist–antagonist functional dataset, with CORE CLEAN as the primary analysis set and FINAL STRICT / BROAD SENSITIVITY as curation-sensitivity layers.
+- Molecular descriptor and fingerprint generation, frozen Kennard–Stone partitioning, and training-only model/feature selection.
+- Binding-affinity regression and agonist–antagonist classification.
+- SHAP-based interpretation of descriptor and Morgan-environment contributions.
+- Robustness analyses, including random/scaffold split sensitivity, Y-randomization, threshold sensitivity, calibration and applicability-domain assessment.
+- Stereochemistry-aware scaffold analysis, mixed-efficacy chemical neighborhoods, and matched same-scaffold agonist–antagonist pairs.
+
+## Excluded
+
+- Receptor docking and redocking.
+- Protein–ligand interaction fingerprints (including ProLIF/IFP analyses).
+- Receptor structural-template comparisons and docking-state analyses.
+- Molecular-dynamics system preparation, equilibration, production and trajectory analyses.
+
+## Repository clarification
+
+The repository was initially assembled as an integrated machine-learning and docking package. The current manuscript workflow is **NB00–NB10**. The DCK00–DCK06 notebooks, `docking/` outputs, and docking-specific figures are retained as legacy archival materials for provenance/follow-up work only; they are not part of this article and should not be cited as evidence for its conclusions. The notebook-scope flags in `manifests/notebook_manifest.csv` identify this distinction.

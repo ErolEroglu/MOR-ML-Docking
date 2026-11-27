@@ -1,8 +1,8 @@
 path,size_bytes
-CITATION.cff,714
+CITATION.cff,1304
 DATA_AND_CONTENT_LICENSE.md,1259
 LICENSE,1083
-README.md,5081
+README.md,6315
 RELEASE_NOTES_v1.0.0.md,669
 data/README.md,80
 data/curated/CHEMBL233_agonist_antagonist_BROAD_SENSITIVITY_20260901T115710Z.csv,694007
@@ -51,11 +51,11 @@ docking/redocking_validation/DCK00_structure_benchmark_full_20260904T100448Z.csv
 docking/redocking_validation/DCK01_receptor_redocking_summary_20260904T113410Z.csv,1318
 docking/redocking_validation/DCK01_redocking_seed_summary_20260904T113410Z.csv,3116
 docking/redocking_validation/DCK01b_final_audit_report_20260904T125223Z.json,644
-docs/DATA_DICTIONARY.md,2070
-docs/NOTEBOOK_SCOPE.md,393
-docs/PAPER1_METHODS_LEDGER.md,1441
-docs/PAPER1_SCOPE.md,458
-environment/README_environment.md,558
+docs/DATA_DICTIONARY.md,2378
+docs/NOTEBOOK_SCOPE.md,902
+docs/PAPER1_METHODS_LEDGER.md,2394
+docs/PAPER1_SCOPE.md,2089
+environment/README_environment.md,930
 environment/requirements_docking.txt,219
 environment/requirements_ml.txt,153
 figures/main/Figure1_MOR_integrated_workflow.png,206969
@@ -75,7 +75,7 @@ figures/supplementary/NB09_functional_Y_randomization_20260903T084731Z.png,45794
 figures/supplementary/NB09_functional_calibration_20260903T084731Z.png,121687
 figures/supplementary/NB09_functional_threshold_sensitivity_20260903T084731Z.png,206737
 manifests/notebook_json_validation.csv,2109
-manifests/notebook_manifest.csv,7176
+manifests/notebook_manifest.csv,7166
 manifests/public_release_audit.csv,274
 manifests/software_versions/DCK01_v2_software_versions_20260904T113410Z.json,400
 manifests/software_versions/DCK02_v1_2_software_versions_20260904T180612Z.json,351
@@ -114,7 +114,7 @@ notebooks/02_docking/18_MOR_DCK04_Frozen_Receptor_3State_3Seed_Docking.ipynb,597
 notebooks/02_docking/19_MOR_DCK05_Pose_Reconstruction_ProLIF_IFP.ipynb,62612
 notebooks/02_docking/20_MOR_DCK05b_Full_130_Feature_Aggregation_Repair.ipynb,50859
 notebooks/02_docking/21_MOR_DCK06_Matched_Pair_IFP_Statistics.ipynb,58389
-results/README.md,123
+results/README.md,342
 results/applicability_domain/NB09_AD_stratified_performance_20260903T084731Z.csv,496
 results/applicability_domain/NB09_binding_leverage_AD_20260903T084731Z.csv,45388
 results/applicability_domain/NB09_functional_hybrid_AD_20260903T084731Z.csv,44218
