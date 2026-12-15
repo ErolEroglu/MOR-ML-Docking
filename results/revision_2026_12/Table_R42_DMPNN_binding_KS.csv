@@ -1,0 +1,2 @@
+task,model,fold,evaluation,n_train,n_eval,epochs,graph_hidden_dim,trainable_parameters,seconds,train_R2,train_RMSE,train_MAE,eval_R2,eval_RMSE,eval_MAE,R2_gap
+binding,Chemprop_DMPNN,0,KS_TEST,1874,468,40,300,318301,35.51326045799999,0.6769813084936707,0.7211264817605944,0.5476217699092318,0.6110690856206396,0.7871503022648627,0.610299712541371,0.06591222287303111
