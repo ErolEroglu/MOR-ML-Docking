@@ -4,6 +4,10 @@ This repository contains the frozen reproducibility package for the study **“I
 
 The project focuses on human μ-opioid receptor (MOR; CHEMBL233) and integrates assay-aware ChEMBL curation, binding-affinity regression, agonist-vs-antagonist classification, SHAP interpretation, chemotype-controlled stress testing, active/inactive-state docking, and matched-pair protein–ligand interaction fingerprints.
 
+## December 2026 manuscript revision
+
+Additional evaluation tables are available in [results/revision_2026_12](results/revision_2026_12/README.md), including regularization, boosting, temporal validation, chirality, similarity-only and Chemprop benchmarks. The two output-cleared Chemprop notebooks are available in [notebooks/03_revision](notebooks/03_revision/). These additions are separate from the original frozen release; the docking and earlier ML files below are retained for archival continuity. The revised manuscript focuses on binding affinity, functional classification and scaffold-resolved chemical diversity. Cross-source μOR-Ligand validation remains unverified and is not a confirmed result of this revision. See the revision directory README for the distinction between completed and outstanding reproducibility materials.
+
 ## Frozen Paper 1 scope
 
 **Included:** NB00–NB10 and DCK00–DCK06, including the DCK01b, DCK01c and DCK05b audit/correction stages.  
